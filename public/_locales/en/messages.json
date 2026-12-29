@@ -1,0 +1,810 @@
+{
+  "extName": {
+    "message": "ListSweep",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Batch clean, deduplicate, remove unavailable videos, and sort YouTube playlists.",
+    "description": "Extension description"
+  },
+  "statusReady": {
+    "message": "Ready",
+    "description": "Ready status badge"
+  },
+  "permissionEditable": {
+    "message": "Editable",
+    "description": "Editable playlist permission mode label"
+  },
+  "permissionReadonly": {
+    "message": "Read-only",
+    "description": "Read-only playlist permission mode label"
+  },
+  "permissionUnauthenticated": {
+    "message": "Signed out",
+    "description": "Unauthenticated permission mode label"
+  },
+  "actionCancel": {
+    "message": "Cancel",
+    "description": "Cancel button label"
+  },
+  "embeddedExpandButton": {
+    "message": "Expand ListSweep panel",
+    "description": "Button to expand the embedded ListSweep panel on a YouTube playlist page"
+  },
+  "embeddedCollapseButton": {
+    "message": "Collapse ListSweep panel",
+    "description": "Button to collapse the embedded ListSweep panel on a YouTube playlist page"
+  },
+  "unauthenticatedTitle": {
+    "message": "Sign in to YouTube",
+    "description": "Title shown when the user is not signed in to YouTube"
+  },
+  "unauthenticatedActionRedetect": {
+    "message": "Re-detect",
+    "description": "Button label to re-check authentication status"
+  },
+  "readonlyBannerTitle": {
+    "message": "Read-only · Copy only",
+    "description": "Compact banner label for read-only playlists"
+  },
+  "loadingDetectingContext": {
+    "message": "Detecting playlist...",
+    "description": "Loading label while querying active tab context"
+  },
+  "loadingPlaylistProgress": {
+    "message": "$LOADED$ / $TOTAL$",
+    "description": "Progress text while paginating through a playlist",
+    "placeholders": {
+      "loaded": {
+        "content": "$1",
+        "example": "100"
+      },
+      "total": {
+        "content": "$2",
+        "example": "1250"
+      }
+    }
+  },
+  "loadingPlaylistComplete": {
+    "message": "$TOTAL$ items",
+    "description": "Summary text when playlist loading finishes",
+    "placeholders": {
+      "total": {
+        "content": "$1",
+        "example": "1250"
+      }
+    }
+  },
+  "loadingPlaylistErrorTitle": {
+    "message": "Load failed",
+    "description": "Error banner heading when playlist loading fails"
+  },
+  "loadingPlaylistRetry": {
+    "message": "Retry",
+    "description": "Retry button label after an error"
+  },
+  "selectionCountLabel": {
+    "message": "$COUNT$ sel.",
+    "description": "Label showing number of selected items in Side Panel",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "selectionSelectAll": {
+    "message": "Select all",
+    "description": "Button label to select all loaded videos"
+  },
+  "selectionClear": {
+    "message": "Clear",
+    "description": "Button label to clear video selection"
+  },
+  "videoUnavailableBadge": {
+    "message": "Unavailable",
+    "description": "Badge label for unavailable, private, or deleted videos"
+  },
+  "videoWatchedLabel": {
+    "message": "Watched $PERCENT$%",
+    "description": "Accessible label for video watch progress",
+    "placeholders": {
+      "percent": {
+        "content": "$1",
+        "example": "75"
+      }
+    }
+  },
+  "playlistEmptyItems": {
+    "message": "This playlist has no videos yet.",
+    "description": "Empty list message when a playlist has 0 videos"
+  },
+  "embeddedSelectVideoAria": {
+    "message": "Select video: $TITLE$",
+    "description": "ARIA label for embedded panel video row checkbox",
+    "placeholders": {
+      "title": {
+        "content": "$1",
+        "example": "Sample Video"
+      }
+    }
+  },
+  "embeddedRefreshAria": {
+    "message": "Reload playlist",
+    "description": "ARIA label for refresh button in embedded panel header"
+  },
+  "videoOpenInNewTabAria": {
+    "message": "Open video in new tab: $TITLE$",
+    "description": "ARIA label and tooltip for external video link button",
+    "placeholders": {
+      "title": {
+        "content": "$1",
+        "example": "Sample Video"
+      }
+    }
+  },
+  "sortOriginal": {
+    "message": "Original order",
+    "description": "Sort by original playlist order"
+  },
+  "sortOriginalReverse": {
+    "message": "Reverse order",
+    "description": "Sort by original order reversed"
+  },
+  "sortTitleAsc": {
+    "message": "Title (A → Z)",
+    "description": "Sort by title ascending"
+  },
+  "sortTitleDesc": {
+    "message": "Title (Z → A)",
+    "description": "Sort by title descending"
+  },
+  "sortChannelAsc": {
+    "message": "Channel (A → Z)",
+    "description": "Sort by channel name ascending"
+  },
+  "sortDurationAsc": {
+    "message": "Duration (Short → Long)",
+    "description": "Sort by duration ascending"
+  },
+  "sortDurationDesc": {
+    "message": "Duration (Long → Short)",
+    "description": "Sort by duration descending"
+  },
+  "sortWatchedDesc": {
+    "message": "Watched progress (High → Low)",
+    "description": "Sort by watched progress descending"
+  },
+  "filterSearchPlaceholder": {
+    "message": "Search title / channel...",
+    "description": "Placeholder for keyword search input"
+  },
+  "filterToggleButton": {
+    "message": "Filters",
+    "description": "Toggle multi-dimensional filter drawer"
+  },
+  "filterResetButton": {
+    "message": "Reset filters",
+    "description": "Reset all filter criteria"
+  },
+  "sortLabel": {
+    "message": "Sort",
+    "description": "Label for sort selector"
+  },
+  "filterMatchedCount": {
+    "message": "$MATCHED$/$TOTAL$",
+    "description": "Filtered vs total count indicator",
+    "placeholders": {
+      "matched": {
+        "content": "$1",
+        "example": "25"
+      },
+      "total": {
+        "content": "$2",
+        "example": "120"
+      }
+    }
+  },
+  "sortApplyToYouTubeButton": {
+    "message": "Apply sort to YouTube (LIS minimal moves)",
+    "description": "Button to write back current sort order to YouTube via LIS minimal moves"
+  },
+  "filterDurationLabel": {
+    "message": "Duration",
+    "description": "Duration filter section label"
+  },
+  "filterDurationAll": {
+    "message": "Any duration",
+    "description": "All durations option"
+  },
+  "filterDurationShort": {
+    "message": "Short (< 4 min)",
+    "description": "Short videos duration option"
+  },
+  "filterDurationMedium": {
+    "message": "Medium (4–20 min)",
+    "description": "Medium videos duration option"
+  },
+  "filterDurationLong": {
+    "message": "Long (> 20 min)",
+    "description": "Long videos duration option"
+  },
+  "filterDurationCustom": {
+    "message": "Custom seconds range",
+    "description": "Custom duration range option"
+  },
+  "filterDurationMinSec": {
+    "message": "Min (sec)",
+    "description": "Minimum custom duration in seconds"
+  },
+  "filterDurationMaxSec": {
+    "message": "Max (sec)",
+    "description": "Maximum custom duration in seconds"
+  },
+  "filterWatchStatusLabel": {
+    "message": "Watch status",
+    "description": "Watch status filter label"
+  },
+  "filterWatchAll": {
+    "message": "All",
+    "description": "All watch statuses"
+  },
+  "filterWatchUnwatched": {
+    "message": "Unwatched",
+    "description": "Unwatched filter option"
+  },
+  "filterWatchWatching": {
+    "message": "In progress",
+    "description": "Watching in progress filter option"
+  },
+  "filterWatchWatched": {
+    "message": "Watched",
+    "description": "Watched filter option"
+  },
+  "filterAvailabilityLabel": {
+    "message": "Availability",
+    "description": "Availability filter label"
+  },
+  "filterAvailabilityAll": {
+    "message": "All",
+    "description": "All availability statuses"
+  },
+  "filterAvailabilityPlayable": {
+    "message": "Playable",
+    "description": "Playable videos only"
+  },
+  "filterAvailabilityUnplayable": {
+    "message": "Unavailable / Private / Deleted",
+    "description": "Unavailable videos only"
+  },
+  "filterChannelsLabel": {
+    "message": "Channel",
+    "description": "Channel single-select filter label"
+  },
+  "filterChannelsAll": {
+    "message": "All channels",
+    "description": "All channels option in channel dropdown"
+  },
+  "filterNoMatches": {
+    "message": "No matches",
+    "description": "Empty list message when active filters match zero videos"
+  },
+  "dedupeNoneFound": {
+    "message": "No duplicates",
+    "description": "Shown when no duplicates exist"
+  },
+  "dedupeKeepOldest": {
+    "message": "Old",
+    "description": "Keep earliest added video"
+  },
+  "dedupeKeepNewest": {
+    "message": "New",
+    "description": "Keep most recently added video"
+  },
+  "dedupeSelectButton": {
+    "message": "Dedupe: select $COUNT$ duplicates",
+    "description": "Button to select all duplicate items for deletion",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "unavailableNoneFound": {
+    "message": "No dead links",
+    "description": "Shown when no unavailable videos exist"
+  },
+  "unavailableSelectButton": {
+    "message": "Dead links: select $COUNT$ unavailable",
+    "description": "Button to select all unavailable videos",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "4"
+      }
+    }
+  },
+  "transferMoveTitle": {
+    "message": "Move to playlist",
+    "description": "Modal title for moving selected videos"
+  },
+  "transferCopyTitle": {
+    "message": "Copy to playlist",
+    "description": "Modal title for copying selected videos"
+  },
+  "transferMoveAtomicNote": {
+    "message": "Atomic: adds to target before removing from source",
+    "description": "Concise explanation of atomic add-then-remove protection during Move"
+  },
+  "transferLoadingPlaylists": {
+    "message": "Loading playlists...",
+    "description": "Loading text while fetching user playlists"
+  },
+  "transferNoTargetPlaylists": {
+    "message": "No target playlists found",
+    "description": "Shown when no other editable playlists are found"
+  },
+  "transferSkipExistingLabel": {
+    "message": "Skip existing in target",
+    "description": "Checkbox label to skip duplicate videos already in target playlist"
+  },
+  "transferAllSkippedNotice": {
+    "message": "All selected videos already exist in target",
+    "description": "Notice when all selected items are skipped because they exist in target"
+  },
+  "transferCheckingTarget": {
+    "message": "Checking...",
+    "description": "Button label while loading target playlist videoIds"
+  },
+  "transferNextPreview": {
+    "message": "Preview",
+    "description": "Proceed from target selection to Dry-Run preview modal"
+  },
+  "dryRunTitleDelete": {
+    "message": "Confirm batch delete",
+    "description": "Dry-Run modal title for delete"
+  },
+  "dryRunTitleCopy": {
+    "message": "Confirm copy to playlist",
+    "description": "Dry-Run modal title for copy"
+  },
+  "dryRunTitleMove": {
+    "message": "Confirm move to playlist",
+    "description": "Dry-Run modal title for move"
+  },
+  "dryRunTitleReorder": {
+    "message": "Confirm YouTube reorder",
+    "description": "Dry-Run modal title for LIS reorder"
+  },
+  "dryRunConfirmDelete": {
+    "message": "Delete ($COUNT$)",
+    "description": "Confirm button for delete",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "dryRunConfirmCopy": {
+    "message": "Copy ($COUNT$)",
+    "description": "Confirm button for copy",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "dryRunConfirmMove": {
+    "message": "Move ($COUNT$)",
+    "description": "Confirm button for move",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "dryRunConfirmReorder": {
+    "message": "Apply ($COUNT$ moves)",
+    "description": "Confirm button for LIS reorder",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "durationLessThanOneSec": {
+    "message": "< 1s",
+    "description": "Estimated duration under 1 second"
+  },
+  "durationMinutesSeconds": {
+    "message": "~$MIN$m $SEC$s",
+    "description": "Estimated duration in minutes and seconds",
+    "placeholders": {
+      "min": {
+        "content": "$1",
+        "example": "2"
+      },
+      "sec": {
+        "content": "$2",
+        "example": "15"
+      }
+    }
+  },
+  "durationSecondsOnly": {
+    "message": "~$SEC$s",
+    "description": "Estimated duration in seconds",
+    "placeholders": {
+      "sec": {
+        "content": "$1",
+        "example": "8"
+      }
+    }
+  },
+  "dryRunBadge": {
+    "message": "Dry-Run",
+    "description": "Badge in Dry-Run modal header"
+  },
+  "dryRunTargetPlaylist": {
+    "message": "→ $TITLE$",
+    "description": "Target playlist name shown in Dry-Run modal",
+    "placeholders": {
+      "title": {
+        "content": "$1",
+        "example": "Watch Later 2"
+      }
+    }
+  },
+  "dryRunMetricAffected": {
+    "message": "Items",
+    "description": "Affected items metric label"
+  },
+  "dryRunMetricRequests": {
+    "message": "Reqs",
+    "description": "Estimated API requests metric label"
+  },
+  "dryRunMetricDuration": {
+    "message": "Time",
+    "description": "Estimated execution duration metric label"
+  },
+  "dryRunReorderLisSummary": {
+    "message": "LIS keep $KEPT$ · move $MOVES$",
+    "description": "Concise LIS optimization summary in reorder Dry-Run modal",
+    "placeholders": {
+      "kept": {
+        "content": "$1",
+        "example": "85"
+      },
+      "moves": {
+        "content": "$2",
+        "example": "15"
+      }
+    }
+  },
+  "dryRunSkippedExistingNotice": {
+    "message": "Skipped $COUNT$ existing",
+    "description": "Notice showing count of skipped duplicate videos",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "dryRunUnavailableWarningTitle": {
+    "message": "$COUNT$ unavailable videos cannot be restored after removal",
+    "description": "Concise warning when removing unavailable videos",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "batchOpDelete": {
+    "message": "Batch Delete",
+    "description": "Batch operation label for delete"
+  },
+  "batchOpUndo": {
+    "message": "Undo Delete",
+    "description": "Batch operation label for undo"
+  },
+  "batchOpCopy": {
+    "message": "Batch Copy",
+    "description": "Batch operation label for copy"
+  },
+  "batchOpMove": {
+    "message": "Batch Move",
+    "description": "Batch operation label for move"
+  },
+  "batchOpReorder": {
+    "message": "Apply Sort to YouTube",
+    "description": "Batch operation label for LIS reorder"
+  },
+  "batchStatusPaused": {
+    "message": "Paused",
+    "description": "Paused batch status badge"
+  },
+  "batchStatusRunning": {
+    "message": "Running",
+    "description": "Running batch status badge"
+  },
+  "batchStatusQueued": {
+    "message": "Queued",
+    "description": "Queued batch status badge"
+  },
+  "batchStatusCancelled": {
+    "message": "Cancelled",
+    "description": "Cancelled batch status badge"
+  },
+  "batchStatusCompleted": {
+    "message": "Completed",
+    "description": "Completed batch status badge"
+  },
+  "batchQueuedCountBadge": {
+    "message": "+$COUNT$ queued",
+    "description": "Compact badge showing how many background batch tasks are queued",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "batchCancelledSourceTabClosed": {
+    "message": "Source tab closed",
+    "description": "Compact status tag shown when a task was aborted because its source tab closed"
+  },
+  "batchActionCancelQueued": {
+    "message": "Cancel queued task",
+    "description": "Tooltip and ARIA label to cancel a queued background task"
+  },
+  "batchCountersLabel": {
+    "message": "✓ $SUCCEEDED$ · ✕ $FAILED$",
+    "description": "Live succeeded and failed counters during batch execution",
+    "placeholders": {
+      "succeeded": {
+        "content": "$1",
+        "example": "10"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "batchActionResume": {
+    "message": "Resume",
+    "description": "Resume paused batch button"
+  },
+  "batchActionPause": {
+    "message": "Pause",
+    "description": "Pause running batch button"
+  },
+  "batchActionCancel": {
+    "message": "Cancel",
+    "description": "Cancel running batch button"
+  },
+  "batchReportSummary": {
+    "message": "$SUCCEEDED$/$TOTAL$ ($FAILED$ failed)",
+    "description": "Summary line in QueueExecutionReport banner",
+    "placeholders": {
+      "total": {
+        "content": "$1",
+        "example": "10"
+      },
+      "succeeded": {
+        "content": "$2",
+        "example": "9"
+      },
+      "failed": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "batchReportDismiss": {
+    "message": "Dismiss",
+    "description": "Dismiss execution report banner"
+  },
+  "batchReportHideFailures": {
+    "message": "Hide failures ($COUNT$)",
+    "description": "Hide failed items list button",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "batchReportShowFailures": {
+    "message": "View failures ($COUNT$)",
+    "description": "Show failed items list button",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "batchReportReloadPlaylist": {
+    "message": "Reload playlist",
+    "description": "Reload playlist button after undo or partial reorder"
+  },
+  "undoBannerTitle": {
+    "message": "Undo delete",
+    "description": "Heading for in-memory undo banner"
+  },
+  "undoInMemoryHint": {
+    "message": "In-memory only per playlist; clears on next delete or browser restart",
+    "description": "Tooltip hint explaining undoQueue is strictly in-memory per playlist in background"
+  },
+  "undoButtonLabel": {
+    "message": "Undo last delete ($COUNT$)",
+    "description": "Undo button label with count of deleted items",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "reorderAlreadySortedNotice": {
+    "message": "Already in order",
+    "description": "Notice when LIS calculates 0 required moves"
+  },
+  "actionDeleteSelected": {
+    "message": "Delete ($COUNT$)",
+    "description": "Delete selected items button",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "actionMoveSelected": {
+    "message": "Move to playlist",
+    "description": "Move selected items to another playlist button"
+  },
+  "actionCopySelected": {
+    "message": "Copy to playlist",
+    "description": "Copy selected items to another playlist button"
+  },
+  "errorInvalidBackgroundResponse": {
+    "message": "Invalid response received from background service worker.",
+    "description": "Error when Side Panel receives a malformed response from the background service worker"
+  },
+  "errorRuntimeMessageFailed": {
+    "message": "Failed to send runtime message.",
+    "description": "Fallback error when chrome.runtime.sendMessage throws a non-Error value"
+  },
+  "errorMissingSetVideoId": {
+    "message": "Missing setVideoId for playlist item.",
+    "description": "Error when attempting to delete an item that has no setVideoId"
+  },
+  "errorMissingSourceSetVideoId": {
+    "message": "Missing setVideoId for source playlist item.",
+    "description": "Error when attempting to move an item whose source entry lacks setVideoId"
+  },
+  "errorYtCfgUnavailable": {
+    "message": "Unable to read YouTube configuration (ytcfg). Please refresh the page and try again.",
+    "description": "Error when content script cannot read YouTube ytcfg configuration"
+  },
+  "errorSessionUnauthenticated": {
+    "message": "YouTube session is not authenticated.",
+    "description": "Error when YouTube session cookies are missing or user is signed out"
+  },
+  "errorRemoveVideoRejected": {
+    "message": "YouTube rejected the remove video request.",
+    "description": "Fallback error when YouTube rejects ACTION_REMOVE_VIDEO"
+  },
+  "errorAddVideoRejected": {
+    "message": "YouTube rejected the add video request.",
+    "description": "Fallback error when YouTube rejects ACTION_ADD_VIDEO"
+  },
+  "errorMoveVideoRejected": {
+    "message": "YouTube rejected the move video request.",
+    "description": "Fallback error when YouTube rejects ACTION_MOVE_VIDEO_BEFORE"
+  },
+  "errorUnsupportedMessageType": {
+    "message": "Unsupported message type: $TYPE$",
+    "description": "Error when content script receives an unsupported runtime message type",
+    "placeholders": {
+      "type": {
+        "content": "$1",
+        "example": "UNKNOWN_ACTION"
+      }
+    }
+  },
+  "errorInnerTubeHttpStatus": {
+    "message": "YouTube API ($ENDPOINT$) request failed with HTTP $STATUS$.",
+    "description": "Error when a YouTube InnerTube HTTP request returns a non-OK status code",
+    "placeholders": {
+      "endpoint": {
+        "content": "$1",
+        "example": "browse/edit_playlist"
+      },
+      "status": {
+        "content": "$2",
+        "example": "429"
+      }
+    }
+  },
+  "errorUnexpectedContentScript": {
+    "message": "Unexpected content script error.",
+    "description": "Fallback error when content script catches an unexpected non-Error exception"
+  },
+  "errorInvalidTabResponse": {
+    "message": "Received an invalid response from the YouTube tab.",
+    "description": "Error when background worker receives a malformed response from the YouTube tab"
+  },
+  "errorTabUnreachable": {
+    "message": "Unable to reach YouTube tab",
+    "description": "Fallback detail when background worker cannot reach the YouTube tab"
+  },
+  "errorTabCommunicationFailed": {
+    "message": "Unable to communicate with YouTube tab ($DETAIL$). Please refresh the YouTube page.",
+    "description": "Error shown when background worker fails to send a message to the YouTube tab",
+    "placeholders": {
+      "detail": {
+        "content": "$1",
+        "example": "Receiving end does not exist"
+      }
+    }
+  },
+  "errorActiveTabNotPlaylist": {
+    "message": "Active tab is not a YouTube playlist page.",
+    "description": "Error when executing a playlist action while the active tab is not a YouTube playlist"
+  },
+  "errorNetwork": {
+    "message": "Network error",
+    "description": "Fallback error when a batch request fails with an empty Error message"
+  },
+  "errorUnknown": {
+    "message": "Unknown error",
+    "description": "Fallback error when a batch request throws a non-Error value"
+  },
+  "errorOperationFailed": {
+    "message": "Operation failed",
+    "description": "Fallback error when a batch operation fails without a detailed reason"
+  },
+  "errorEditPlaylistInvalidPayload": {
+    "message": "Invalid playlist edit response payload.",
+    "description": "Error when edit_playlist returns a non-object payload"
+  },
+  "errorInnerTubeApiError": {
+    "message": "YouTube API returned an error.",
+    "description": "Fallback error when InnerTube returns an error object without message or status"
+  },
+  "errorEditPlaylistStatus": {
+    "message": "Playlist edit failed with status: $STATUS$.",
+    "description": "Error when edit_playlist returns a non-succeeded status string",
+    "placeholders": {
+      "status": {
+        "content": "$1",
+        "example": "STATUS_FAILED"
+      }
+    }
+  },
+  "errorEditPlaylistUnknown": {
+    "message": "Unknown playlist edit failure.",
+    "description": "Fallback error when edit_playlist fails without status or toast message"
+  },
+  "errorSourceTabClosed": {
+    "message": "Source tab was closed. Batch task cancelled.",
+    "description": "Error when the locked source YouTube tab is closed during or before a background batch task"
+  },
+  "errorSourceTabNotYouTube": {
+    "message": "Source tab navigated away from YouTube. Cannot continue batch task.",
+    "description": "Error when the locked source tab navigated away from https://www.youtube.com/*"
+  },
+  "errorTargetTabNotFound": {
+    "message": "Specified YouTube tab was not found. Please reopen the playlist and try again.",
+    "description": "Error when a requested targetTabId cannot be resolved or is not on YouTube"
+  }
+}

@@ -1,0 +1,810 @@
+{
+  "extName": {
+    "message": "ListSweep",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "YouTube 播放清單批次清理、去重、死鏈偵測與智慧排序工具",
+    "description": "Extension description"
+  },
+  "statusReady": {
+    "message": "就緒",
+    "description": "Ready status badge"
+  },
+  "permissionEditable": {
+    "message": "可編輯",
+    "description": "Editable playlist permission mode label"
+  },
+  "permissionReadonly": {
+    "message": "唯讀",
+    "description": "Read-only playlist permission mode label"
+  },
+  "permissionUnauthenticated": {
+    "message": "未登入",
+    "description": "Unauthenticated permission mode label"
+  },
+  "actionCancel": {
+    "message": "取消",
+    "description": "Cancel button label"
+  },
+  "embeddedExpandButton": {
+    "message": "展開 ListSweep 整理面板",
+    "description": "Button to expand the embedded ListSweep panel on a YouTube playlist page"
+  },
+  "embeddedCollapseButton": {
+    "message": "收合 ListSweep 整理面板",
+    "description": "Button to collapse the embedded ListSweep panel on a YouTube playlist page"
+  },
+  "unauthenticatedTitle": {
+    "message": "請先登入 YouTube",
+    "description": "Title shown when the user is not signed in to YouTube"
+  },
+  "unauthenticatedActionRedetect": {
+    "message": "重新偵測",
+    "description": "Button label to re-check authentication status"
+  },
+  "readonlyBannerTitle": {
+    "message": "唯讀模式 · 僅支援複製",
+    "description": "Compact banner label for read-only playlists"
+  },
+  "loadingDetectingContext": {
+    "message": "偵測清單中...",
+    "description": "Loading label while querying active tab context"
+  },
+  "loadingPlaylistProgress": {
+    "message": "$LOADED$ / $TOTAL$",
+    "description": "Progress text while paginating through a playlist",
+    "placeholders": {
+      "loaded": {
+        "content": "$1",
+        "example": "100"
+      },
+      "total": {
+        "content": "$2",
+        "example": "1250"
+      }
+    }
+  },
+  "loadingPlaylistComplete": {
+    "message": "共 $TOTAL$ 部",
+    "description": "Summary text when playlist loading finishes",
+    "placeholders": {
+      "total": {
+        "content": "$1",
+        "example": "1250"
+      }
+    }
+  },
+  "loadingPlaylistErrorTitle": {
+    "message": "載入失敗",
+    "description": "Error banner heading when playlist loading fails"
+  },
+  "loadingPlaylistRetry": {
+    "message": "重試",
+    "description": "Retry button label after an error"
+  },
+  "selectionCountLabel": {
+    "message": "已選 $COUNT$",
+    "description": "Label showing number of selected items in Side Panel",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "selectionSelectAll": {
+    "message": "全選",
+    "description": "Button label to select all loaded videos"
+  },
+  "selectionClear": {
+    "message": "取消全選",
+    "description": "Button label to clear video selection"
+  },
+  "videoUnavailableBadge": {
+    "message": "無法播放",
+    "description": "Badge label for unavailable, private, or deleted videos"
+  },
+  "videoWatchedLabel": {
+    "message": "已觀看 $PERCENT$%",
+    "description": "Accessible label for video watch progress",
+    "placeholders": {
+      "percent": {
+        "content": "$1",
+        "example": "75"
+      }
+    }
+  },
+  "playlistEmptyItems": {
+    "message": "此播放清單目前沒有影片。",
+    "description": "Empty list message when a playlist has 0 videos"
+  },
+  "embeddedSelectVideoAria": {
+    "message": "選取影片：$TITLE$",
+    "description": "ARIA label for embedded panel video row checkbox",
+    "placeholders": {
+      "title": {
+        "content": "$1",
+        "example": "Sample Video"
+      }
+    }
+  },
+  "embeddedRefreshAria": {
+    "message": "重新載入播放清單",
+    "description": "ARIA label for refresh button in embedded panel header"
+  },
+  "videoOpenInNewTabAria": {
+    "message": "在新分頁開啟影片：$TITLE$",
+    "description": "ARIA label and tooltip for external video link button",
+    "placeholders": {
+      "title": {
+        "content": "$1",
+        "example": "Sample Video"
+      }
+    }
+  },
+  "sortOriginal": {
+    "message": "原始順序",
+    "description": "Sort by original playlist order"
+  },
+  "sortOriginalReverse": {
+    "message": "加入順序反轉",
+    "description": "Sort by original order reversed"
+  },
+  "sortTitleAsc": {
+    "message": "標題 (A → Z)",
+    "description": "Sort by title ascending"
+  },
+  "sortTitleDesc": {
+    "message": "標題 (Z → A)",
+    "description": "Sort by title descending"
+  },
+  "sortChannelAsc": {
+    "message": "頻道名稱 (A → Z)",
+    "description": "Sort by channel name ascending"
+  },
+  "sortDurationAsc": {
+    "message": "時長（短 → 長）",
+    "description": "Sort by duration ascending"
+  },
+  "sortDurationDesc": {
+    "message": "時長（長 → 短）",
+    "description": "Sort by duration descending"
+  },
+  "sortWatchedDesc": {
+    "message": "觀看進度（高 → 低）",
+    "description": "Sort by watched progress descending"
+  },
+  "filterSearchPlaceholder": {
+    "message": "搜尋標題 / 頻道...",
+    "description": "Placeholder for keyword search input"
+  },
+  "filterToggleButton": {
+    "message": "篩選條件",
+    "description": "Toggle multi-dimensional filter drawer"
+  },
+  "filterResetButton": {
+    "message": "重置篩選",
+    "description": "Reset all filter criteria"
+  },
+  "sortLabel": {
+    "message": "排序",
+    "description": "Label for sort selector"
+  },
+  "filterMatchedCount": {
+    "message": "$MATCHED$/$TOTAL$",
+    "description": "Filtered vs total count indicator",
+    "placeholders": {
+      "matched": {
+        "content": "$1",
+        "example": "25"
+      },
+      "total": {
+        "content": "$2",
+        "example": "120"
+      }
+    }
+  },
+  "sortApplyToYouTubeButton": {
+    "message": "套用目前排序至 YouTube（LIS 最小移動）",
+    "description": "Button to write back current sort order to YouTube via LIS minimal moves"
+  },
+  "filterDurationLabel": {
+    "message": "影片時長",
+    "description": "Duration filter section label"
+  },
+  "filterDurationAll": {
+    "message": "全部時長",
+    "description": "All durations option"
+  },
+  "filterDurationShort": {
+    "message": "短片 (< 4 分鐘)",
+    "description": "Short videos duration option"
+  },
+  "filterDurationMedium": {
+    "message": "中長片 (4–20 分鐘)",
+    "description": "Medium videos duration option"
+  },
+  "filterDurationLong": {
+    "message": "長片 (> 20 分鐘)",
+    "description": "Long videos duration option"
+  },
+  "filterDurationCustom": {
+    "message": "自訂秒數區間",
+    "description": "Custom duration range option"
+  },
+  "filterDurationMinSec": {
+    "message": "最短（秒）",
+    "description": "Minimum custom duration in seconds"
+  },
+  "filterDurationMaxSec": {
+    "message": "最長（秒）",
+    "description": "Maximum custom duration in seconds"
+  },
+  "filterWatchStatusLabel": {
+    "message": "觀看狀態",
+    "description": "Watch status filter label"
+  },
+  "filterWatchAll": {
+    "message": "全部",
+    "description": "All watch statuses"
+  },
+  "filterWatchUnwatched": {
+    "message": "未觀看",
+    "description": "Unwatched filter option"
+  },
+  "filterWatchWatching": {
+    "message": "觀看中",
+    "description": "Watching in progress filter option"
+  },
+  "filterWatchWatched": {
+    "message": "已觀看",
+    "description": "Watched filter option"
+  },
+  "filterAvailabilityLabel": {
+    "message": "可用性",
+    "description": "Availability filter label"
+  },
+  "filterAvailabilityAll": {
+    "message": "全部",
+    "description": "All availability statuses"
+  },
+  "filterAvailabilityPlayable": {
+    "message": "正常可播放",
+    "description": "Playable videos only"
+  },
+  "filterAvailabilityUnplayable": {
+    "message": "不可播放／私人／已刪",
+    "description": "Unavailable videos only"
+  },
+  "filterChannelsLabel": {
+    "message": "頻道",
+    "description": "Channel single-select filter label"
+  },
+  "filterChannelsAll": {
+    "message": "全部頻道",
+    "description": "All channels option in channel dropdown"
+  },
+  "filterNoMatches": {
+    "message": "無符合項目",
+    "description": "Empty list message when active filters match zero videos"
+  },
+  "dedupeNoneFound": {
+    "message": "無重複影片",
+    "description": "Shown when no duplicates exist"
+  },
+  "dedupeKeepOldest": {
+    "message": "留舊",
+    "description": "Keep earliest added video"
+  },
+  "dedupeKeepNewest": {
+    "message": "留新",
+    "description": "Keep most recently added video"
+  },
+  "dedupeSelectButton": {
+    "message": "去重：勾選 $COUNT$ 筆重複項",
+    "description": "Button to select all duplicate items for deletion",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "unavailableNoneFound": {
+    "message": "無死鏈影片",
+    "description": "Shown when no unavailable videos exist"
+  },
+  "unavailableSelectButton": {
+    "message": "死鏈：勾選 $COUNT$ 部不可播放",
+    "description": "Button to select all unavailable videos",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "4"
+      }
+    }
+  },
+  "transferMoveTitle": {
+    "message": "移動至清單",
+    "description": "Modal title for moving selected videos"
+  },
+  "transferCopyTitle": {
+    "message": "複製至清單",
+    "description": "Modal title for copying selected videos"
+  },
+  "transferMoveAtomicNote": {
+    "message": "原子保護：先加入目標，成功後才移除來源",
+    "description": "Concise explanation of atomic add-then-remove protection during Move"
+  },
+  "transferLoadingPlaylists": {
+    "message": "載入清單中...",
+    "description": "Loading text while fetching user playlists"
+  },
+  "transferNoTargetPlaylists": {
+    "message": "無可用目標清單",
+    "description": "Shown when no other editable playlists are found"
+  },
+  "transferSkipExistingLabel": {
+    "message": "略過目標已存在影片",
+    "description": "Checkbox label to skip duplicate videos already in target playlist"
+  },
+  "transferAllSkippedNotice": {
+    "message": "所選影片皆已存在於目標清單",
+    "description": "Notice when all selected items are skipped because they exist in target"
+  },
+  "transferCheckingTarget": {
+    "message": "比對中...",
+    "description": "Button label while loading target playlist videoIds"
+  },
+  "transferNextPreview": {
+    "message": "預覽確認",
+    "description": "Proceed from target selection to Dry-Run preview modal"
+  },
+  "dryRunTitleDelete": {
+    "message": "確認批次刪除影片",
+    "description": "Dry-Run modal title for delete"
+  },
+  "dryRunTitleCopy": {
+    "message": "確認複製影片至目標清單",
+    "description": "Dry-Run modal title for copy"
+  },
+  "dryRunTitleMove": {
+    "message": "確認移動影片至目標清單",
+    "description": "Dry-Run modal title for move"
+  },
+  "dryRunTitleReorder": {
+    "message": "確認寫回排序至 YouTube",
+    "description": "Dry-Run modal title for LIS reorder"
+  },
+  "dryRunConfirmDelete": {
+    "message": "確認刪除 ($COUNT$)",
+    "description": "Confirm button for delete",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "dryRunConfirmCopy": {
+    "message": "確認複製 ($COUNT$)",
+    "description": "Confirm button for copy",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "dryRunConfirmMove": {
+    "message": "確認移動 ($COUNT$)",
+    "description": "Confirm button for move",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "dryRunConfirmReorder": {
+    "message": "確認套用 ($COUNT$ 步)",
+    "description": "Confirm button for LIS reorder",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "12"
+      }
+    }
+  },
+  "durationLessThanOneSec": {
+    "message": "< 1 秒",
+    "description": "Estimated duration under 1 second"
+  },
+  "durationMinutesSeconds": {
+    "message": "約 $MIN$ 分 $SEC$ 秒",
+    "description": "Estimated duration in minutes and seconds",
+    "placeholders": {
+      "min": {
+        "content": "$1",
+        "example": "2"
+      },
+      "sec": {
+        "content": "$2",
+        "example": "15"
+      }
+    }
+  },
+  "durationSecondsOnly": {
+    "message": "約 $SEC$ 秒",
+    "description": "Estimated duration in seconds",
+    "placeholders": {
+      "sec": {
+        "content": "$1",
+        "example": "8"
+      }
+    }
+  },
+  "dryRunBadge": {
+    "message": "Dry-Run",
+    "description": "Badge in Dry-Run modal header"
+  },
+  "dryRunTargetPlaylist": {
+    "message": "→ $TITLE$",
+    "description": "Target playlist name shown in Dry-Run modal",
+    "placeholders": {
+      "title": {
+        "content": "$1",
+        "example": "Watch Later 2"
+      }
+    }
+  },
+  "dryRunMetricAffected": {
+    "message": "筆數",
+    "description": "Affected items metric label"
+  },
+  "dryRunMetricRequests": {
+    "message": "請求",
+    "description": "Estimated API requests metric label"
+  },
+  "dryRunMetricDuration": {
+    "message": "耗時",
+    "description": "Estimated execution duration metric label"
+  },
+  "dryRunReorderLisSummary": {
+    "message": "LIS 保留 $KEPT$ · 搬移 $MOVES$",
+    "description": "Concise LIS optimization summary in reorder Dry-Run modal",
+    "placeholders": {
+      "kept": {
+        "content": "$1",
+        "example": "85"
+      },
+      "moves": {
+        "content": "$2",
+        "example": "15"
+      }
+    }
+  },
+  "dryRunSkippedExistingNotice": {
+    "message": "已略過 $COUNT$ 部重複影片",
+    "description": "Notice showing count of skipped duplicate videos",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  },
+  "dryRunUnavailableWarningTitle": {
+    "message": "含 $COUNT$ 部不可播放影片，移除後無法復原",
+    "description": "Concise warning when removing unavailable videos",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "batchOpDelete": {
+    "message": "批次刪除",
+    "description": "Batch operation label for delete"
+  },
+  "batchOpUndo": {
+    "message": "復原刪除",
+    "description": "Batch operation label for undo"
+  },
+  "batchOpCopy": {
+    "message": "批次複製",
+    "description": "Batch operation label for copy"
+  },
+  "batchOpMove": {
+    "message": "批次移動",
+    "description": "Batch operation label for move"
+  },
+  "batchOpReorder": {
+    "message": "套用排序至 YouTube",
+    "description": "Batch operation label for LIS reorder"
+  },
+  "batchStatusPaused": {
+    "message": "已暫停",
+    "description": "Paused batch status badge"
+  },
+  "batchStatusRunning": {
+    "message": "執行中",
+    "description": "Running batch status badge"
+  },
+  "batchStatusQueued": {
+    "message": "排隊中",
+    "description": "Queued batch status badge"
+  },
+  "batchStatusCancelled": {
+    "message": "已中止",
+    "description": "Cancelled batch status badge"
+  },
+  "batchStatusCompleted": {
+    "message": "已完成",
+    "description": "Completed batch status badge"
+  },
+  "batchQueuedCountBadge": {
+    "message": "+$COUNT$ 排隊",
+    "description": "Compact badge showing how many background batch tasks are queued",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "batchCancelledSourceTabClosed": {
+    "message": "來源分頁已關閉",
+    "description": "Compact status tag shown when a task was aborted because its source tab closed"
+  },
+  "batchActionCancelQueued": {
+    "message": "取消排隊任務",
+    "description": "Tooltip and ARIA label to cancel a queued background task"
+  },
+  "batchCountersLabel": {
+    "message": "✓ $SUCCEEDED$ · ✕ $FAILED$",
+    "description": "Live succeeded and failed counters during batch execution",
+    "placeholders": {
+      "succeeded": {
+        "content": "$1",
+        "example": "10"
+      },
+      "failed": {
+        "content": "$2",
+        "example": "1"
+      }
+    }
+  },
+  "batchActionResume": {
+    "message": "繼續",
+    "description": "Resume paused batch button"
+  },
+  "batchActionPause": {
+    "message": "暫停",
+    "description": "Pause running batch button"
+  },
+  "batchActionCancel": {
+    "message": "中止",
+    "description": "Cancel running batch button"
+  },
+  "batchReportSummary": {
+    "message": "$SUCCEEDED$/$TOTAL$（失敗 $FAILED$）",
+    "description": "Summary line in QueueExecutionReport banner",
+    "placeholders": {
+      "total": {
+        "content": "$1",
+        "example": "10"
+      },
+      "succeeded": {
+        "content": "$2",
+        "example": "9"
+      },
+      "failed": {
+        "content": "$3",
+        "example": "1"
+      }
+    }
+  },
+  "batchReportDismiss": {
+    "message": "關閉",
+    "description": "Dismiss execution report banner"
+  },
+  "batchReportHideFailures": {
+    "message": "隱藏失敗明細 ($COUNT$)",
+    "description": "Hide failed items list button",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "batchReportShowFailures": {
+    "message": "檢視失敗明細 ($COUNT$)",
+    "description": "Show failed items list button",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "2"
+      }
+    }
+  },
+  "batchReportReloadPlaylist": {
+    "message": "重新載入清單",
+    "description": "Reload playlist button after undo or partial reorder"
+  },
+  "undoBannerTitle": {
+    "message": "可復原刪除",
+    "description": "Heading for in-memory undo banner"
+  },
+  "undoInMemoryHint": {
+    "message": "僅暫存於背景記憶體，各清單獨立保存至下次刪除或重啟瀏覽器",
+    "description": "Tooltip hint explaining undoQueue is strictly in-memory per playlist in background"
+  },
+  "undoButtonLabel": {
+    "message": "復原上次刪除 ($COUNT$)",
+    "description": "Undo button label with count of deleted items",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "reorderAlreadySortedNotice": {
+    "message": "順序已一致，無須搬移",
+    "description": "Notice when LIS calculates 0 required moves"
+  },
+  "actionDeleteSelected": {
+    "message": "刪除 ($COUNT$)",
+    "description": "Delete selected items button",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "actionMoveSelected": {
+    "message": "移動至清單",
+    "description": "Move selected items to another playlist button"
+  },
+  "actionCopySelected": {
+    "message": "複製至清單",
+    "description": "Copy selected items to another playlist button"
+  },
+  "errorInvalidBackgroundResponse": {
+    "message": "收到來自背景服務的無效回應。",
+    "description": "Error when Side Panel receives a malformed response from the background service worker"
+  },
+  "errorRuntimeMessageFailed": {
+    "message": "傳送擴充功能內部訊息失敗。",
+    "description": "Fallback error when chrome.runtime.sendMessage throws a non-Error value"
+  },
+  "errorMissingSetVideoId": {
+    "message": "播放清單項目缺少必要識別碼（setVideoId）。",
+    "description": "Error when attempting to delete an item that has no setVideoId"
+  },
+  "errorMissingSourceSetVideoId": {
+    "message": "來源播放清單項目缺少必要識別碼（setVideoId）。",
+    "description": "Error when attempting to move an item whose source entry lacks setVideoId"
+  },
+  "errorYtCfgUnavailable": {
+    "message": "無法讀取 YouTube 頁面設定（ytcfg），請重新整理頁面後再試。",
+    "description": "Error when content script cannot read YouTube ytcfg configuration"
+  },
+  "errorSessionUnauthenticated": {
+    "message": "YouTube 登入工作階段已失效或尚未登入。",
+    "description": "Error when YouTube session cookies are missing or user is signed out"
+  },
+  "errorRemoveVideoRejected": {
+    "message": "YouTube 拒絕移除此影片。",
+    "description": "Fallback error when YouTube rejects ACTION_REMOVE_VIDEO"
+  },
+  "errorAddVideoRejected": {
+    "message": "YouTube 拒絕新增此影片。",
+    "description": "Fallback error when YouTube rejects ACTION_ADD_VIDEO"
+  },
+  "errorMoveVideoRejected": {
+    "message": "YouTube 拒絕移動此影片位置。",
+    "description": "Fallback error when YouTube rejects ACTION_MOVE_VIDEO_BEFORE"
+  },
+  "errorUnsupportedMessageType": {
+    "message": "不支援的訊息類型：$TYPE$",
+    "description": "Error when content script receives an unsupported runtime message type",
+    "placeholders": {
+      "type": {
+        "content": "$1",
+        "example": "UNKNOWN_ACTION"
+      }
+    }
+  },
+  "errorInnerTubeHttpStatus": {
+    "message": "YouTube API（$ENDPOINT$）請求失敗（HTTP $STATUS$）。",
+    "description": "Error when a YouTube InnerTube HTTP request returns a non-OK status code",
+    "placeholders": {
+      "endpoint": {
+        "content": "$1",
+        "example": "browse/edit_playlist"
+      },
+      "status": {
+        "content": "$2",
+        "example": "429"
+      }
+    }
+  },
+  "errorUnexpectedContentScript": {
+    "message": "頁面腳本發生未預期的錯誤。",
+    "description": "Fallback error when content script catches an unexpected non-Error exception"
+  },
+  "errorInvalidTabResponse": {
+    "message": "收到來自 YouTube 分頁的無效回應。",
+    "description": "Error when background worker receives a malformed response from the YouTube tab"
+  },
+  "errorTabUnreachable": {
+    "message": "無法連線至 YouTube 分頁",
+    "description": "Fallback detail when background worker cannot reach the YouTube tab"
+  },
+  "errorTabCommunicationFailed": {
+    "message": "無法與 YouTube 分頁通訊（$DETAIL$）。請重新整理 YouTube 頁面後再試。",
+    "description": "Error shown when background worker fails to send a message to the YouTube tab",
+    "placeholders": {
+      "detail": {
+        "content": "$1",
+        "example": "Receiving end does not exist"
+      }
+    }
+  },
+  "errorActiveTabNotPlaylist": {
+    "message": "目前使用中的分頁不是 YouTube 播放清單頁面。",
+    "description": "Error when executing a playlist action while the active tab is not a YouTube playlist"
+  },
+  "errorNetwork": {
+    "message": "網路連線錯誤",
+    "description": "Fallback error when a batch request fails with an empty Error message"
+  },
+  "errorUnknown": {
+    "message": "發生未知錯誤",
+    "description": "Fallback error when a batch request throws a non-Error value"
+  },
+  "errorOperationFailed": {
+    "message": "操作執行失敗",
+    "description": "Fallback error when a batch operation fails without a detailed reason"
+  },
+  "errorEditPlaylistInvalidPayload": {
+    "message": "收到無效的播放清單編輯回應格式。",
+    "description": "Error when edit_playlist returns a non-object payload"
+  },
+  "errorInnerTubeApiError": {
+    "message": "YouTube API 回傳錯誤。",
+    "description": "Fallback error when InnerTube returns an error object without message or status"
+  },
+  "errorEditPlaylistStatus": {
+    "message": "播放清單編輯失敗（狀態碼：$STATUS$）。",
+    "description": "Error when edit_playlist returns a non-succeeded status string",
+    "placeholders": {
+      "status": {
+        "content": "$1",
+        "example": "STATUS_FAILED"
+      }
+    }
+  },
+  "errorEditPlaylistUnknown": {
+    "message": "播放清單編輯失敗，原因未知。",
+    "description": "Fallback error when edit_playlist fails without status or toast message"
+  },
+  "errorSourceTabClosed": {
+    "message": "來源分頁已關閉，批次任務已中止。",
+    "description": "Error when the locked source YouTube tab is closed during or before a background batch task"
+  },
+  "errorSourceTabNotYouTube": {
+    "message": "來源分頁已離開 YouTube，無法繼續執行批次任務。",
+    "description": "Error when the locked source tab navigated away from https://www.youtube.com/*"
+  },
+  "errorTargetTabNotFound": {
+    "message": "找不到指定的 YouTube 分頁，請重新開啟播放清單後再試。",
+    "description": "Error when a requested targetTabId cannot be resolved or is not on YouTube"
+  }
+}

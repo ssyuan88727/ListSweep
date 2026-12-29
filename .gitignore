@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# WXT build outputs
+.output/
+.wxt/
+dist/
+
+# Test coverage
+coverage/
+
+# Forbidden lockfiles (pnpm only)
+package-lock.json
+yarn.lock
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.local
+.env
+.env.*
